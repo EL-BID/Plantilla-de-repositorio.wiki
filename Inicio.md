@@ -1,6 +1,6 @@
 # ¡Imagina reutilizar tu herramienta digital para resolver otros desafíos de desarrollo! 
 ## Bienvenido a la wiki de Código para el Desarrollo!
-En esta wiki te enseñamos lo necesario para hacerlo realidad. Aprenderás a **documentar, evaluar y licenciar** una herramienta digital para que esta multiplique sus posibilidades de generar impacto en la región. Aquí te mostramos información sobre:
+En esta wiki te enseñamos **documentar, evaluar y licenciar** una herramienta digital para que esta multiplique sus posibilidades de generar impacto en la región. Aquí te mostramos información sobre:
 * Cómo documentar una herramienta digital
 * Cómo evaluar una herramienta digital
 * Cómo licencias una herramienta digital
@@ -18,8 +18,6 @@ Además, puedes usar **este checklist** para guiarte en tu proceso de desarrollo
 ## ¿Qué herramientas se publican en Código para el Desarrollo?
 Las herramientas digitales recopiladas en este portal son las que tienen **alto potencial de re-uso e impacto en el desarrollo**. 
 
-Por lo general estos 
+**Alto potencial de re-uso
 
 Nota: Esto **NO** son los estándares de desarrollo que soporta el BID. Esto son elementos de apoyo para que puedas hacer que una herramienta digital
-
- <https://github.com/>
