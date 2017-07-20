@@ -1,1 +1,0 @@
-![BID](https://user-images.githubusercontent.com/22085053/28432812-59ee8b7e-6d57-11e7-9fc9-388cf7d6267f.jpg)
