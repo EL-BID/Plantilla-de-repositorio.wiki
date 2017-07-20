@@ -1,5 +1,8 @@
 # ¡Bienvenido a la wiki de Código para el Desarrollo!
 En esta wiki encontrarás información adicional para entender cómo **documentar, evaluar y licenciar** una herramienta digital.
+* Cómo documentar una herramienta digital
+* Cómo evaluar una herramienta digital
+* Cómo licencias una herramienta digital
 
 ### ¿Qué es Código para el Desarrollo?
 [Código para el Desarrollo](code.iadb.org) es la iniciativa del Banco Interamericano de desarrollo que promueve la reutilización de herramientas digitales en la región.
