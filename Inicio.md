@@ -1,4 +1,4 @@
-# ¡Imagina que tu herramienta digital pueda ser reutilizada para resolver otros desafíos de desarrollo! 
+# ¡Imagina reutilizar tu herramienta digital para resolver otros desafíos de desarrollo! 
 ## Bienvenido a la wiki de Código para el Desarrollo!
 En esta wiki te enseñamos lo necesario para hacerlo realidad. Aprenderás a **documentar, evaluar y licenciar** una herramienta digital para que esta multiplique sus posibilidades de generar impacto en la región. Aquí te mostramos información sobre:
 * Cómo documentar una herramienta digital
