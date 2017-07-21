@@ -1,6 +1,6 @@
-La documentación de una herramienta digital es la puerta de entrada para que otros desarrolladores puedan instalar y reutilizar la herramienta, y la para que otros usuario sepan cómo utilizar la herramienta para sacar el máximo provecho de la misma. 
+La documentación de una herramienta digital es la puerta de entrada para que otros desarrolladores puedan instalar y reutilizar la herramienta. Además, esta debe ofrecer instrucciones de uso que guíe a los usuarios finales sobre cómo utilizar la herramienta para sacar el máximo provecho de la misma. 
 
-Esta debe estar visible en carpeta principal de la herramienta y debe contener las siguientes secciones:
+Debe estar visible en carpeta principal y debe contener las siguientes secciones:
 
 * 
 
