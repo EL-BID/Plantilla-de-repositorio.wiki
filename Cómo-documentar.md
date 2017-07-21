@@ -25,6 +25,7 @@ Como una subsección se deben especificar las dependencias de otras herramientas
 Mención a algún punto de contacto de los autores originales. Esto evita perder el rastro al creador de la herramienta
 
 ### Licencia
+Permisos que se otorgan a terceros para reutilizar la herramienta digital. El archivo con la licencia como tal debe estar en un archivo llamado *license.txt* o *licencia.txt*. 
 
-## Otros recursos de interés
-* 
+[Este enlace](https://choosealicense.com/) (en inglés) te puede ayudar a saber qué herramienta digital otorgar a tu herramienta digital.
+
