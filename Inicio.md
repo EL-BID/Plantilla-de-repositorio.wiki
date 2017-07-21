@@ -19,4 +19,4 @@ Las herramientas digitales recopiladas en este portal son las que tienen **alto 
 
 **Alto potencial de re-uso
 
-Nota: Esto **NO** son los estándares de desarrollo que soporta el BID. Esto son elementos de apoyo para que puedas hacer que una herramienta digital
+Nota: Para trabajos relacionados para el BID internamente, el departamento de teconolgía asesorará sobre los requerimientos mínimos del Banco. Código para el Desarrollo sólo ofrece elementos de apoyo para multiplicar el potencial de reusabilidad de una herramienta digital.
