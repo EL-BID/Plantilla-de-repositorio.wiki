@@ -19,4 +19,4 @@ Las herramientas digitales recopiladas en este portal son las que tienen **alto 
 
 **Alto potencial de re-uso
 
-Nota: Para trabajos relacionados para el BID internamente, el departamento de teconolgía asesorará sobre los requerimientos mínimos del Banco. Código para el Desarrollo sólo ofrece elementos de apoyo para multiplicar el potencial de reusabilidad de una herramienta digital.
+*Nota: Para trabajos relacionados para el BID internamente, el departamento de teconolgía asesorará sobre los requerimientos mínimos del Banco. Código para el Desarrollo sólo ofrece elementos de apoyo para multiplicar el potencial de reusabilidad de una herramienta digital.*
