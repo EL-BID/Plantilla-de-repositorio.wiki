@@ -8,6 +8,7 @@ Ofrecer aclaraciones a dos audiencias diferentes:
 
 Aunque existen muchas maneras y formatos de documentar una herramienta digital, al menos las siguientes secciones deben aparecer en la *Documentación de soporte y Uso*:
 
+## Secciones mínimas
 ### Descripción y contexto
 ### Guía de usuario
 ### Guía de instalación
