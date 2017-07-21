@@ -9,10 +9,21 @@ Ofrecer aclaraciones a dos audiencias diferentes:
 Aunque existen muchas maneras y formatos de documentar una herramienta digital, al menos las siguientes secciones deben aparecer en la *Documentación de soporte y Uso*:
 
 ## Secciones mínimas
+
 ### Descripción y contexto
+Descripción de las funcionalidades, el contexto donde fue desarrollado y los problemas de desarrollo que ayudó a resolver.
+
 ### Guía de usuario
+Paso a paso dirigido al usuario final sobre cómo empezar a usar la herramienta digital.
+
 ### Guía de instalación
+Instrucciones de instalación para reutilizar la herramienta digital. En esta sección  
+
+Como una subsección se deben especificar las dependencias de otras herramientas digitales (librerías, frameworks, acceso a bases de datos y licencias de cada recurso).
+
 ### Autores
+Mención a algún punto de contacto de los autores originales. Esto evita perder el rastro al creador de la herramienta
+
 ### Licencia
 
 ## Otros recursos de interés
