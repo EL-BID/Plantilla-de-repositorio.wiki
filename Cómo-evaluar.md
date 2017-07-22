@@ -1,4 +1,6 @@
-Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el **¨Standard Quality Gate¨**. Este estándar está definido por las métricas indicadas en el rubro de la siguiente tabla:
+Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el **¨Standard Quality Gate¨**. Para que la herramienta digital sea calificada como ¨Standard¨, esta debe cumplir como mínimo con todas las métricas indicadas en este nivel.
+
+Este rubro está definido por las métricas indicadas en el rubro de la siguiente tabla:
 
 | Quality Gates 	| Blocker issues 	| Duplicated lines 	| New critical issues 	| Public documented API 	| Technical debt 	| Technical debt ratio 	| Test coverage 	|
 |:-------------:	|:--------------:	|:----------------:	|:-------------------:	|:---------------------:	|:--------------:	|:--------------------:	|:-------------:	|
@@ -6,7 +8,6 @@ Las herramientas digitales que se publican en Código para el Desarrollo deben c
 | Standard      	|       =0       	|       <25%       	|         <10         	|          >50%         	|      <30d      	|         <20%         	|      >25%     	|
 | Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
-Todos los indicadores deben alcanzar el mínimo establecido por el nivel del Quality Gate para que la herramienta digital se pueda catalogar en dicho nivel.
 
 ### Definición de las métricas
 ---
