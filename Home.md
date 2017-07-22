@@ -1,10 +1,13 @@
 ## Bienvenido a la wiki de Código para el Desarrollo!
-En esta wiki te enseñamos **documentar, evaluar y licenciar** una herramienta digital para que esta multiplique sus posibilidades de generar impacto en la región. Aquí te mostramos información sobre:
-* **[Cómo Documentar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Cómo-documentar)**
-* **[Cómo Evaluar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar)**
-* **[Cómo Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
+En esta wiki te enseñamos a **documentar, evaluar y licenciar** una herramienta digital de Código para el Desarrollo. Estas recomendaciones te ayudarán a multiplicar las posibilidades de generar impacto en la región. 
 
-Además, puedes usar **este checklist** para guiarte en tu proceso de desarrollo de la herramienta digital.
+En cada sección también encontrarás los **requerimientos mínimos** para publicar la herramienta en code.iadb.org.
+
+* **[Documentación de Soporte y Uso](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Cómo-documentar)**
+* **[Evaluación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar)**
+* **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
+
+Utiliza **este checklist** para guiarte en tu proceso de desarrollo de la herramienta digital.
 
 ## Recursos
 * Sobre código para el Desarrollo
