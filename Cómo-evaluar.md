@@ -1,4 +1,4 @@
-Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el ¨Standard Quality Gate¨. Este estándar está definido por las métricas indicadas en el rubro de la siguiente tabla:;¡
+Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el **¨Standard Quality Gate¨**. Este estándar está definido por las métricas indicadas en el rubro de la siguiente tabla:
 
 | Quality Gates 	| Blocker issues 	| Duplicated lines 	| New critical issues 	| Public documented API 	| Technical debt 	| Technical debt ratio 	| Test coverage 	|
 |:-------------:	|:--------------:	|:----------------:	|:-------------------:	|:---------------------:	|:--------------:	|:--------------------:	|:-------------:	|
@@ -7,6 +7,7 @@ Las herramientas digitales que se publican en Código para el Desarrollo deben c
 | Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
 ### Definición de las métricas
+---
 #### Blocker issues
 
 The maximum blocker issues is 0. It is very important to ensure that all blocker issues has been fixed due to the fact that this type of issues are bug with a high probability to impact the behavior of the application in production: memory leak, open JDBC connections... The code MUST be immediately fixed.
