@@ -1,3 +1,5 @@
+
+## Requerimientos mínimos
 Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el **¨Standard Quality Gate¨**. Para que la herramienta digital sea calificada como ¨Standard¨, esta debe cumplir como mínimo con todas las métricas indicadas en este nivel.
 
 El nivel de calidad está definido por las métricas indicadas en el rubro de la siguiente tabla:
