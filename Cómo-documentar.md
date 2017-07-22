@@ -1,5 +1,5 @@
 ## Qué es:
----
+
 La **Documentación de Soporte y Uso** de una herramienta digital es la puerta de entrada para que otros desarrolladores puedan instalar y reutilizar la herramienta. Es importante hacer un esfuerzo por documentar lo más claro y conciso posible.
 
 Normalmente se escribe en formato markdown y se usa el nombre *README.md*. Debe estar visible en la carpeta principal de la herramienta digital. 
@@ -9,9 +9,9 @@ La **Documentación de Soporte y Uso** sirve para:
 * **Usuarios finales** - Aprender a usar la herramienta digital.
 
 Las siguientes secciones deben estar incluidas en la *Documentación de soporte y Uso* de las herramientas digitales:
-
-## Requerimientos mínimos
 ---
+## Requerimientos mínimos
+
 La Documentación de Soporte y Uso de las herramientas digitales de Código para el Desarrollo deben contener al menos las siguientes secciones.
 
 ### Descripción y contexto
