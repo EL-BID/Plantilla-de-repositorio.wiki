@@ -9,21 +9,21 @@ La **Documentación de Soporte y Uso** sirve para:
 ## Requerimientos mínimos
 
 Las siguientes secciones deben estar incluidas en la *Documentación de soporte y Uso* de las herramientas digitales:
-### * Descripción y contexto
+### Descripción y contexto
 Descripción de las funcionalidades, el contexto donde fue desarrollado y los problemas de desarrollo que ayudó a resolver.
 
-### * Guía de usuario
+### Guía de usuario
 Paso a paso dirigido al usuario final sobre cómo empezar a usar la herramienta digital.
 
-### * Guía de instalación
+### Guía de instalación
 Instrucciones de instalación para reutilizar la herramienta digital. En esta sección  
 
 Como una subsección se deben especificar las dependencias de otras herramientas digitales (librerías, frameworks, acceso a bases de datos y licencias de cada recurso).
 
-### * Autores
+### Autores
 Mención a algún punto de contacto de los autores originales. Esto evita perder el rastro al creador de la herramienta
 
-### * Licencia
+### Licencia
 Permisos que se otorgan a terceros para reutilizar la herramienta digital. El archivo con la licencia como tal debe estar en un archivo llamado *license.txt* o *licencia.txt*. 
 
 [Este enlace](https://choosealicense.com/) (en inglés) te puede ayudar a saber qué herramienta digital otorgar a tu herramienta digital.
