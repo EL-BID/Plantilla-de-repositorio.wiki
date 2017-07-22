@@ -9,6 +9,7 @@ Este rubro está definido por las métricas indicadas en el rubro de la siguient
 | Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
 
+
 ### Definición de las métricas
 ---
 #### Blocker issues
@@ -43,6 +44,5 @@ If the test coverage ratio is lower than the 50% this means that the application
 
 Esta tabla muestra los estándares adoptados por el proyecto Código para el Desarrollo para evaluar la calidad de escritura del código.
 
-https://el-bid.github.io/Developers-Guide-for-Creating-Digital-Tools/project-evaluation/evaluation-matrix/
-
 ### Más información
+https://el-bid.github.io/Developers-Guide-for-Creating-Digital-Tools/project-evaluation/evaluation-matrix/
