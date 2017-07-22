@@ -6,6 +6,8 @@ Las herramientas digitales que se publican en Código para el Desarrollo deben c
 | Standard      	|       =0       	|       <25%       	|         <10         	|          >50%         	|      <30d      	|         <20%         	|      >25%     	|
 | Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
+Todos los indicadores deben alcanzar el mínimo establecido por el nivel del Quality Gate para que la herramienta digital se pueda catalogar en dicho nivel.
+
 ### Definición de las métricas
 ---
 #### Blocker issues
