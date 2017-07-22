@@ -1,3 +1,7 @@
+Qué es
+La calidad técnica de una herramienta digital se establece en la medida en que la escritura del Código Fuente y la arquitectura de la herramienta digital esté libre de fallos estructurales que puedan bloquear su uso o reutilización y que además se facilite la comprensión en la lectura y modificación del Código Fuente.
+
+Esto es importante para aumentar las posibilidades de re-uso de la herramienta y su potencial de impacto en el desarrollo.
 
 ## Requerimientos mínimos
 Las herramientas digitales que se publican en Código para el Desarrollo deben cumplir con el nivel de calidad establecido por el **¨Standard Quality Gate¨**. Para que la herramienta digital sea calificada como ¨Standard¨, esta debe cumplir como mínimo con todas las métricas indicadas en este nivel.
