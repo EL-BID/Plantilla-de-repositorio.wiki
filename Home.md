@@ -8,3 +8,4 @@ Además, puedes usar **este checklist** para guiarte en tu proceso de desarrollo
 
 ## Recursos
 * Sobre código para el Desarrollo
+* Plantilla para documentar (README.MD)
