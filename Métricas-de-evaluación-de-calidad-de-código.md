@@ -1,3 +1,5 @@
+Estas son las métricas utilizadas en el rubro de evaluación de calidad técnica de las herramientas digitales de Código para el Desarrollo. **Aquí** puedes ver más información sobre el rubro.
+
 ### Definición de las métricas
 ---
 #### Blocker issues
