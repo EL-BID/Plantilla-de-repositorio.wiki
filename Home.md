@@ -4,7 +4,7 @@ Las herramientas digitales de Código para el Desarrollo se caracterizan por ten
 
 * **[Documentación de Soporte y Uso](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Documentaci%C3%B3n-de-Soporte-y-Uso)**
 * **[Evaluación técnica](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
-* **[Licenciamiento](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
+* **[Licenciamiento](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
 
 En cada sección también encontrarás los **requerimientos mínimos** para publicar la herramienta en code.iadb.org.
 
