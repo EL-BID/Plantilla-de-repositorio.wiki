@@ -7,7 +7,7 @@ La **Documentación de Soporte y Uso** sirve para:
 
 **[Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)** encontrarás una plantilla con una explicación de las secciones a completar.
 
-## Requerimientos mínimos
+## Requerisitos mínimos
 
 Las siguientes secciones son las mínimas que deben estar incluidas en la *Documentación de soporte y Uso*:
 ### Descripción y contexto
