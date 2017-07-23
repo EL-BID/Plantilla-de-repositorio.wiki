@@ -19,7 +19,7 @@ Paso a paso dirigido al usuario final sobre cómo empezar a usar la herramienta 
 ### Guía de instalación
 Instrucciones de instalación para reutilizar y configurar la herramienta digital. Esta sección está dirigida a desarrolladores. 
 
-En otra sub-sección, se deben especificar las dependencias de otras herramientas digitales (librerías, frameworks, acceso a bases de datos y licencias de cada recurso).
+En otra sub-sección, se deben especificar las dependencias de otras herramientas digitales (librerías, frameworks, acceso a bases de datos y licencias de cada recurso), en caso de ser necesario.
 
 ### Autores
 Mención a algún punto de contacto de los autores originales. Esto evita perder el rastro al creador de la herramienta
