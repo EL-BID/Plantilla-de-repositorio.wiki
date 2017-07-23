@@ -13,4 +13,4 @@ El nivel de calidad está definido por las métricas indicadas en el rubro de la
 | Standard      	|       =0       	|       <25%       	|         <10         	|          >50%         	|      <30d      	|         <20%         	|      >25%     	|
 | Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
-* [Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/M%C3%A9tricas-de-evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo) podrás leer más información sobre el significado de las métricas de evaluación de código utilizadas en este rubro.
+* [En este enlace](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/M%C3%A9tricas-de-evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo) podrás leer más información sobre el significado de las métricas de evaluación de código utilizadas en este rubro.
