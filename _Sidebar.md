@@ -8,6 +8,6 @@ Otros recursos de interés:
 * [Métricas de evaluación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/M%C3%A9tricas-de-evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)
 * Licencia BID
 * Checklist
-* Plantilla README.md
+* [Plantilla README.md](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)
 
 
