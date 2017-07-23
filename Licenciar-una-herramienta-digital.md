@@ -2,7 +2,7 @@ La licencia de una herramienta digital otorga permisos y especifica las condicio
 
 Para licenciar una herramienta digital es necesario copiar el texto de la licencia en un archivo *LICENCE.md* o *LICENSE.txt* en la carpeta raíz de la herramienta digital. Según el tipo de licencia utilizada será necesario cambiar la fecha u otra información adicional del texto.
 
-
+Puedes consultar los tipos de licencia más comunes en esta web: www.Choosealicence.com (en inglés).
 
 **Una herramienta digital carente de licencia no podrá ser publicada en Código para el Desarrollo.**
 
