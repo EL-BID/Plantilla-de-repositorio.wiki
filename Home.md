@@ -8,7 +8,7 @@ Las herramientas digitales de Código para el Desarrollo se caracterizan por ten
 
 En cada sección también encontrarás los **requerimientos mínimos** para publicar la herramienta en code.iadb.org.
 
-*Nota: El contenido de esta wiki es específica para herramientas digitales que van a ser publicadas en Código para el Desarrollo. Para herramientas que van a ser usadas internamente en el BID, es necesario consultar con el departamento de tecnología los requerimientos mínimos para cada proyecto. Código para el Desarrollo tiene como objetivo ofrecer elementos de apoyo para fomentar y apoyar la apertura de conocimiento.*
+- *Nota: El contenido de esta wiki es específica para herramientas digitales que van a ser publicadas en Código para el Desarrollo. Para herramientas que van a ser usadas internamente en el BID, es necesario consultar con el departamento de tecnología los requerimientos mínimos para cada proyecto. Código para el Desarrollo tiene como objetivo ofrecer elementos de apoyo para fomentar y apoyar la apertura de conocimiento.*
 
 ## Recursos
 * [Sobre código para el Desarrollo](http://code.iadb.org/about)
