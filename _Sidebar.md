@@ -1,6 +1,6 @@
-* **[Home](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki)**
-* **[Documentación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Cómo-documentar)**
-* **[Evaluación técnica](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar)**
+* **[Inicio](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki)**
+* **[Documentación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Documentaci%C3%B3n-de-Soporte-y-Uso)**
+* **[Evaluación técnica](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
 * **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
 
 Otros recursos de interés:
