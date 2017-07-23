@@ -4,7 +4,7 @@
 * **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
 
 Otros recursos de interés:
-* Cómo evaluar
+* [Cómo evaluar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar-la-calidad-del-c%C3%B3digo)
 * Métricas de evaluación
 * Licencia BID
 * Checklist
