@@ -6,6 +6,6 @@ Puedes consultar los tipos de licencia más comunes en esta web: www.Choosealice
 
 **Una herramienta digital carente de licencia no podrá ser publicada en Código para el Desarrollo.**
 
-### Requisitos mínimos
+## Requisitos mínimos
 * Disponer de una licencia
 * Disponer de la licencia BID, en caso de que la herramienta digital haya sido financiada por el Banco y no se especifique lo contrario en el contrato.
