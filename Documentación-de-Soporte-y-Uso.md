@@ -1,6 +1,6 @@
 La **Documentación de Soporte y Uso** de una herramienta digital es la puerta de entrada para que otros desarrolladores puedan instalar y reutilizar la herramienta. Es importante hacer un esfuerzo por documentar lo más claro y conciso posible.
 
-Normalmente se escribe en formato markdown y se usa el nombre *README.md*. Debe estar visible en la carpeta principal de la herramienta digital. *[Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)* encontrarás una plantilla que te ayudará en este proceso.
+Normalmente se escribe en formato markdown y se usa el nombre *README.md*. Debe estar visible en la carpeta principal de la herramienta digital. **[Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)** encontrarás una plantilla que te ayudará en este proceso.
 
 La **Documentación de Soporte y Uso** sirve para:
 * **Desarrolladores** - Aprenden a instalar y modificar la herramienta digital.
