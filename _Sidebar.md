@@ -8,5 +8,6 @@ Otros recursos de interés:
 * Métricas de evaluación
 * Licencia BID
 * Checklist
+* Plantilla README.md
 
 
