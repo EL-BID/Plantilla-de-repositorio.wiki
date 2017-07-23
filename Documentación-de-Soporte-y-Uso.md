@@ -5,7 +5,7 @@ La **Documentación de Soporte y Uso** sirve para:
 * **Desarrolladores** - Aprenden a instalar y modificar la herramienta digital.
 * **Usuarios finales** - Aprender a usar la herramienta digital.
 
-**[Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)** encontrarás una plantilla que te ayudará en este proceso.
+**[Aquí](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)** encontrarás una plantilla con una explicación de las secciones a completar.
 
 ## Requerimientos mínimos
 
