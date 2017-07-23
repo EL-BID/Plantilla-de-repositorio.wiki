@@ -9,7 +9,7 @@ La **Documentación de Soporte y Uso** sirve para:
 
 ## Requerimientos mínimos
 
-Las siguientes secciones deben estar incluidas en la *Documentación de soporte y Uso* de las herramientas digitales:
+Las siguientes secciones son las mínimas que deben estar incluidas en la *Documentación de soporte y Uso*:
 ### Descripción y contexto
 Descripción de las funcionalidades, el contexto donde fue desarrollado y los problemas de desarrollo que ayudó a resolver.
 
