@@ -1,4 +1,4 @@
-## !Bienvenido a la wiki de Código para el Desarrollo!
+## !Bienvenido a la Guía de Código para el Desarrollo!
 
 Las herramientas digitales de Código para el Desarrollo se caracterizan por tener alto potencial de reutilización y alto impacto en el desarrollo. En esta wiki te enseñamos a **documentar, evaluar y licenciar** una herramienta digital para que cumpla estas características. Estas recomendaciones te ayudarán a multiplicar las posibilidades de generar impacto en la región. 
 
