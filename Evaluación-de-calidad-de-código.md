@@ -9,7 +9,7 @@ Las herramientas digitales que se publican en Código para el Desarrollo deben c
 
 El nivel de calidad está definido por las métricas indicadas en el rubro de la siguiente tabla:
 
-| Quality Gates 	| Blocker issues 	| Duplicated lines 	| New critical issues 	| Public documented API 	| Technical debt 	| Technical debt ratio 	| Test coverage 	|
+| Quality Gates 	| Blocker issues 	| Duplicated lines 	|Critical issues 	| Public documented API 	| Technical debt 	| Technical debt ratio 	| Test coverage 	|
 |:-------------:	|:--------------:	|:----------------:	|:-------------------:	|:---------------------:	|:--------------:	|:--------------------:	|:-------------:	|
 | Bajo          	|       =0       	|       <50%       	|         <20         	|          >25%         	|      <60d      	|         <40%         	|      >10%     	|
 | Standard      	|       =0       	|       <25%       	|         <10         	|          >50%         	|      <30d      	|         <20%         	|      >25%     	|
