@@ -7,7 +7,7 @@ La **Documentación de Soporte y Uso** sirve para:
 
 Este repositorio contiene una **[plantilla de README.md](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)** para ayudar a completar la *Documentación de Soporte y Uso*.
 
-## Requerisitos mínimos
+## Requisitos mínimos
 
 Las siguientes secciones son las mínimas que deben estar incluidas en la *Documentación de soporte y Uso*:
 ### Descripción y contexto
