@@ -1,0 +1,7 @@
+Qué significa
+Para evaluar la calidad del código fuente de una herramienta digital, realizamos un análisis de código estático del programa a través de un software especializado para ello. El análisis de código estático se encarga de evaluar el estilo de programación, la arquitectura y la documentación del propio código (líneas de código comentadas). Para saber más sobre las métricas más comunes puedes visitar [este enlace](https://el-bid.github.io/Developers-Guide-for-Creating-Digital-Tools/project-evaluation/).
+
+Existen muchas herramientas que te pueden ayudar a hacer estas tareas. [SonarQube](sonarqube.org) es una de las herramientas de código abierto que te permiten llevar a cabo estas tareas. Sin embargo, en [este enlance](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis) puedes encontrar un listado de muchas otras herramientas con el mismo fin. 
+
+## ¿Cómo evaluamos en Código para el Desarrollo?
+En Código para el Desarrollo utilizamos la herramienta [SonarQube](sonarqube.org) y hemos diseñado nuestro propio rubro para calificar la calidad técnica de una herramienta digital. Más información sobre el rubro en la página de **[evaluación de calidad de código](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**.
