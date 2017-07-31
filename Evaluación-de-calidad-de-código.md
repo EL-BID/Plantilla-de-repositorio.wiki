@@ -11,8 +11,8 @@ El nivel de calidad está definido por las métricas indicadas en el rubro de la
 
 | Quality Gates 	| Blocker issues 	| Duplicated lines 	|Critical issues 	| Public documented API 	| Technical debt 	| Technical debt ratio 	| Test coverage 	|
 |:-------------:	|:--------------:	|:----------------:	|:-------------------:	|:---------------------:	|:--------------:	|:--------------------:	|:-------------:	|
-| Bajo          	|       =0       	|       <50%       	|         <20         	|          >25%         	|      <60d      	|         <40%         	|      >10%     	|
+| Low          	|       =0       	|       <50%       	|         <20         	|          >25%         	|      <60d      	|         <40%         	|      >10%     	|
 | Standard      	|       =0       	|       <25%       	|         <10         	|          >50%         	|      <30d      	|         <20%         	|      >25%     	|
-| Hard          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
+| High          	|       =0       	|       <15%       	|          <0         	|          >60%         	|      <10d      	|         <20%         	|      >70%     	|
 
 * En [este enlace](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/M%C3%A9tricas-de-evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo) podrás leer más información sobre el significado de las métricas de evaluación de código utilizadas en este rubro.
