@@ -1,7 +1,5 @@
 La calidad técnica de una herramienta digital se establece en la medida en que la escritura del Código Fuente y la arquitectura de la herramienta digital esté libre de fallos estructurales que puedan bloquear su uso o reutilización y que además faciliten la comprensión en la lectura y modificación del Código Fuente.
 
-
-
 * Para evaluar la calidad del código es necesario utilizar softwares especializados. En [este enlace](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar-la-calidad-del-c%C3%B3digo) puedes leer más sobre cómo evaluar una herramienta digital.
 
 ## Requerimientos mínimos
